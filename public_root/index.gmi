@@ -1,0 +1,34 @@
+# 🔭 Kennedy: Search Gemini Space
+=> /search 🔍 Search
+=> /image-search 🖼 Image Search
+
+## 🏎 Delorean Time Machine
+It's like the Wayback Machine, but for Gemini
+=> /archive/ 🏎 View Archived Content
+
+## Capsule Tools
+=> /reports/site-health 🩺 Capsule Health Report
+=> /site-search/ 🎯 Site Search (Add Search to your Capsule!)
+=> /reports/domain-backlinks ↩️ Backlinks to Capsule
+
+## Gemini Tools
+=> /certs/validator/ 🔏 Certificate and Key Validator
+=> /tools/url-tester 🐛 Gemini URL Tester
+=> /tools/robots-tester 🤖 Robots.txt Validator
+=> /page-info ℹ️ URL Metadata Lookup
+
+## Metadata about Gemini Space
+=> /stats 📏 Kennedy Statistics
+=> /observatory/known-hosts All known Gemini Capsules
+=> /observatory/favicon.txt Favicon.txt analysis 🕵️‍♀️🌮💃. Please fun is good.
+=> /observatory/security.txt Capsules using security.txt
+
+## About Kennedy
+=> /docs/features.gmi Features
+=> /docs/search.gmi Search examples and options
+=> /docs/crawling.gmi What is crawled, from where, and how it is indexed
+=> /.well-known/security.txt Report security issues
+=> /changelog.gmi Changelog (in TinyLog format)
+
+=> /kennedy.gmi "But Because They Are Hard"
+=> /colophon.gmi Colophon

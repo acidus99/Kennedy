@@ -1,0 +1,4 @@
+# Kennedy Observatory
+
+=> /observatory/known-hosts All known Gemini Capsules
+=> /observatory/security.txt Capsules using security.txt

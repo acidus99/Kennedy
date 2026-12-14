@@ -1,0 +1,5 @@
+# Kennedy Documentation
+
+=> /docs/search.gmi Search examples and options
+=> /docs/features.gmi Features
+=> /docs/crawling.gmi What is crawled, from where, and how it is indexed

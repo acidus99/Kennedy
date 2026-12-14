@@ -1,0 +1,6 @@
+# 🔏 Certificate and Key Validator
+
+Helping Geminauts validate certificate or public key changes since 2023!
+
+=> about.gmi What does this do?
+=> check Validate a capsule's certificate and public key

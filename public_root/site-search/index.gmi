@@ -1,0 +1,6 @@
+# 🎯 Kennedy Site Search
+
+Add a search feature to your capsule, with just a single link!
+
+=> create Create for your capsule
+=> about.gmi How does this work?

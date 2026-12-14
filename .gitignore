@@ -224,3 +224,6 @@ packages/
 #BMH
 .vs/
 .idea/
+
+# Local deployment settings
+/Makefile.local

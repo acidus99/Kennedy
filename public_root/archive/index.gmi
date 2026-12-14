@@ -1,0 +1,13 @@
+# 🏎 Delorean Time Machine
+
+Welcome to Delorean, the Time Machine for Geminispace!
+
+🗄️ Storing millions of captures, of a million URLs, across thousands of capsules, including those that no longer exist
+
+=> /archive/search Search for URLs in the Time Machine (e.g. "mozz.us" or "/starwars/")
+=> /archive/history View captures for a specific URL
+
+=> faq.gmi Delorean FAQ
+=> about.gmi About the Time Machine
+=> stats 📏 Archive Statistics
+=> submit.gmi Submit content to the archive

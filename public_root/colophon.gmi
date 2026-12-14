@@ -1,0 +1,34 @@
+# Colophon: Kennedy Search
+
+Kennedy Search is created and maintained by Acidus.
+
+This software is written in .NET 8, and is built on top of RocketForce.
+
+=> https://github.com/acidus99/RocketForce
+
+Kennedy runs on a late 2014 Mac mini running Linux. It runs the crawler, indexer, and search engine.
+
+## Essential Equipment
+
+* M2 Macbook Air
+* LG UltraFine 5K Display
+* Microsoft Sculpt keyboard
+* 1 Gbps Fiber connection
+
+## Software used to create Kennedy
+* Rider IDE from JetBrains
+* ChatGPT Codex
+* TextMate
+* make
+* Lagrange
+* Alhena
+
+## Other
+* Coffee, with a splash of milk and a squirt of Hershey's chocolate syrup
+* Endless playlists of synthwave, lo-fi, techno, and ambient music
+
+## Thanks
+* My wife and kids
+* Pampered pets
+
+Made with ❤️ and 🦾 in Atlanta

@@ -1,0 +1,5 @@
+# 🔐 Certificates
+
+Fun with Certificates and Keys from Gemini Capsules.
+
+=> validator/ Certificate and Key Validator

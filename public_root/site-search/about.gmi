@@ -1,0 +1,24 @@
+# 🎯 About Kennedy Site Search
+
+I wanted to allow anyone to add a search feature to their capsule without needing to be a programmer. It turned out to be easier than I expected. This works because Kennedy indexes all of Geminispace and offers a `site:` modifier to return results only for a specific capsule.
+
+Putting these together, people can create a special link to include in their capsule that looks like this:
+
+```
+=> gemini://kennedy.gemi.dev/site-search/s/[DOMAIN NAME]/
+```
+When someone clicks that link, they can submit a search query and get results just for that capsule!
+
+=> create Create Site Search for your capsule
+
+## How does it work?
+
+* The domain name to search is stored inside the structure of the link.
+* When you click the link, Kennedy extracts the domain name and includes it in the text prompt of a `10` response, so users can type their search query.
+* When the user submits their query, Kennedy again extracts the domain name and creates a search query: "site:[domain name] [the user's search query]". It then uses a `31` redirect response to send that query to Kennedy's normal search results page, as if the user had submitted the entire query.
+
+## Inspiration
+
+Back in the mid-2000s, Google offered a "Site Search" feature that allowed anyone to add search functionality to their website. They did this by embedding some HTML into the page. I wanted to do something similar for Gemini, with the added challenge that gemtext does not have the same capabilities as HTML!
+
+=> https://web.archive.org/web/20081231030633/http://www.askdavetaylor.com/how_can_i_add_a_google_search_box_to_my_web_site.html Archived: How can I add a Google Search Box to My Web Site?

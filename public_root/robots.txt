@@ -1,0 +1,13 @@
+# Exclude our search results.
+user-agent:*
+Disallow:/search
+Disallow:/lucky
+Disallow:/image-search
+
+Disallow:/archive/history
+Disallow:/archive/search
+Disallow:/archive/cached
+
+Disallow:/page-info?
+Disallow:/reports/site-health?
+Disallow:/reports/domain-backlinks?

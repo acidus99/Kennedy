@@ -1,0 +1,2 @@
+# For security issues found in this capsule.
+Contact: mailto:acidus@gemi.dev
