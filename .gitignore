@@ -225,5 +225,6 @@ packages/
 .vs/
 .idea/
 
-# Local deployment settings
-/Makefile.local
+# Local development TLS
+localhost-kennedy.crt
+localhost-kennedy.key

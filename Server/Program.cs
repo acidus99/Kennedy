@@ -1,32 +1,20 @@
-﻿using System;
-using System.IO;
-using System.Security.Cryptography.X509Certificates;
-using Kennedy.Server.Controllers;
-using Microsoft.Extensions.Configuration;
+﻿using Kennedy.Server.Controllers;
 using RocketForce;
 
 namespace Kennedy.Server;
 
 class Program
 {
-    static void Main(string[] args)
+    static int Main(string[] args)
     {
-        LoadSettings(args);
-        Console.WriteLine($"settings '{Settings.Global.DataRoot}'");
-
-        X509Certificate2? serverCertificate;
-        if (!CertificateUtils.TryLoadCertificate(Settings.Global.CertificateFile, Settings.Global.KeyFile,
-                out serverCertificate) || serverCertificate == null)
+        if (!ServerCommandLine.TryLoad(args, out var settings, out var certificate, out var exitCode))
         {
-            Console.WriteLine("Could not load certificate");
-            return;
+            return exitCode;
         }
 
-        GeminiServer server = new GeminiServer(
-            Settings.Global.Host,
-            Settings.Global.Port,
-            serverCertificate,
-            Settings.Global.PublicRoot)
+        Settings.Global = settings;
+        using var serverCertificate = certificate;
+        GeminiServer server = new GeminiServer(settings.Host, settings.Port, serverCertificate, settings.PublicRoot)
         {
             IsMaskingRemoteIPs = false
         };
@@ -94,39 +82,6 @@ class Program
         });
 
         server.Run();
-    }
-
-    static void LoadSettings(string[] args)
-    {
-        string settingsFile = "";
-        if (args.Length > 0)
-        {
-            Console.Write($"Using setting file via command line '{args[0]}'");
-            settingsFile = args[0];
-        }
-        else if(!string.IsNullOrEmpty(Environment.GetEnvironmentVariable("ENV")))
-        {
-            Console.Write($"Using settings file via environment variables ");
-            settingsFile = $"appsettings.{Environment.GetEnvironmentVariable("ENV")}.json";
-        }
-        Console.WriteLine($"'{settingsFile}");
-        if(!File.Exists(settingsFile))
-        {
-            Console.WriteLine("Could not locate settings file");
-            System.Environment.Exit(1);
-        }
-        // Build a config object, using env vars and JSON providers.
-        IConfiguration config = new ConfigurationBuilder()
-            .AddJsonFile(settingsFile)
-            .Build();
-        // Get values from the config given their key and their target type.
-
-        var settings = config.GetSection("Settings").Get<Settings>();
-
-        if(settings == null)
-        {
-            throw new ApplicationException("Could not create global settings object. Received null");
-        }
-        Settings.Global = settings;
+        return 0;
     }
 }

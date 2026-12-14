@@ -22,6 +22,21 @@ Visit `gemini://kennedy.gemi.dev` with a [Gemini client](https://github.com/kr1s
 
 [John F. Kennedy Address at Rice University, Sept. 12, 1962](https://www.rice.edu/kennedy)
 
+## Run the server locally
+
+From the Kennedy checkout, pass the public files and a prepared crawl snapshot:
+
+```sh
+dotnet run --project Server/Kennedy.Server.csproj -- \
+  --public-root ./public_root --crawl-data-root "[crawl data directory for indexer]"
+```
+
+Connect to `gemini://localhost:1965`. With no TLS flags, each launch generates
+`localhost-kennedy.crt` and `localhost-kennedy.key` in the working directory and
+overwrites any existing pair. To keep the same certificate across launches, pass
+`--cert localhost-kennedy.crt --key localhost-kennedy.key`.
+Run with `--help` to see all server options.
+
 ## Projects
 - **Kennedy.Crawler** - Crawler logic (Url Frontiers, Queues, etc)
 - **Kennedy.CrawlData** - Models and storage systems for documents, meta data, and full text search
