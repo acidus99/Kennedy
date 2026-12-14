@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <WarningsAsErrors>Nullable</WarningsAsErrors>
@@ -17,7 +17,7 @@
   <ItemGroup>
     <PackageReference Include="NTextCat" Version="0.3.65" />
     <PackageReference Include="SixLabors.ImageSharp" Version="3.1.12" />
-    <PackageReference Include="FileSignatures" Version="5.2.0" />
+    <PackageReference Include="FileSignatures" Version="7.3.0" />
   </ItemGroup>
   <ItemGroup>
     <None Remove="Magick.NET-Q8-AnyCPU" />
